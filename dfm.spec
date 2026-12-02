@@ -1,7 +1,7 @@
 Name:		dfm
 Summary:	Dino file manager
 Version:	0.5
-Release:	2
+Release:	3
 License:	GPLv3+
 Group:		Graphical desktop/Other
 URL:		https://dfm.sourceforge.net/
